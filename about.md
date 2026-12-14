@@ -21,28 +21,33 @@ title: "About"
 
 Advisor: Prof. Donald Ebeigbe, [Control & Autonomous Robotics Lab](https://sites.psu.edu/carl/).
 
-Research focus: learning-based robot locomotion, navigation, state estimation for robots.
+Dissertation: *Stateful and Error-Aware Policy Inputs for Torque-Based Reinforcement Learning Locomotion* (expected August 2027).
+
+Research focus: torque-based RL with adversarial motion priors (AMP), Mamba-based policies, and learned state estimation.
 </div>
 
 <div class="card" markdown="1">
 ### National Chung Hsing University (NCHU), Taiwan &mdash; Fall 2017 – Spring 2021
 **B.S. in Bio-Industrial Mechatronics Engineering.** Junior/Senior GPA 4.13/4.3, Rank 1/53.
 
-Advisor: Prof. Yao-Chuan Tsai, [Precision & Micro-Mechatronics Lab](https://pmmlnchu.wordpress.com/). 
+Advisor: [Prof. Yao-Chuan Tsai](https://pmmlnchu.wordpress.com/advisor/), [Precision & Micro-Mechatronics Lab](https://pmmlnchu.wordpress.com/). 
 </div>
 
 ## Experience
 
 <div class="card" markdown="1">
-### Research Intern, [AlphaZ Robotics](https://alpha-z.ai/) &mdash; Summer 2025 – Present
-- Built IsaacLab environments for RL-based obstacle avoidance and LiDAR-based navigation, and deployed trained local-planner policies on the Unitree Go1/Go2 for real-world experiments.
-- Designed a Mamba-based temporal policy architecture for long-horizon navigation, contributing to an accepted IROS 2026 paper.
+### Research Intern, [AlphaZ Robotics](https://alpha-z.ai/) &mdash; Summer 2025; Summer 2026 – Present
+- Training hazard-aware RL policies in Isaac Lab for autonomous patrolling of industrial sites.
+- Built Isaac Lab environments for RL-based obstacle avoidance and LiDAR-based navigation.
+- Designed [StratMamba](stratmamba.html), a Mamba-based navigation policy (first-author, IROS 2026), with a 0.4% timeout rate vs. 34.0% for LSTM.
+- Deployed StratMamba on a real Unitree Go1 with a 16-beam LiDAR: 73/80 successful runs vs. 26/80 for LSTM.
 </div>
 
 <div class="card" markdown="1">
 ### Research Assistant, [Control & Autonomous Robotics Lab](https://sites.psu.edu/carl/), PSU &mdash; Fall 2025 – Present
-- Developed torque-based reinforcement learning policies for energy-efficient quadruped locomotion in IsaacLab.
-- Designed adversarial imitation learning pipelines to improve gait stability and robustness.
+- Built a 1 kHz torque-based AMP locomotion policy in Isaac Lab and analyzed energy use across gaits on varied terrain.
+- Studied policy input design for learned tracking control.
+- Studied learned state estimators under different rate, feedback, and noise conditions, evaluated on real Go1 data (under review, L4DC).
 </div>
 
 <div class="card" markdown="1">
@@ -51,13 +56,13 @@ Advisor: Prof. Yao-Chuan Tsai, [Precision & Micro-Mechatronics Lab](https://pmml
 </div>
 
 <div class="card" markdown="1">
-### Team Captain & Lead, Embedded Systems Team, PSU Mechnittany &mdash; Fall 2024 – Summer 2025
+### Team Captain & Lead, Embedded Systems Team ([RoboMaster RoboX](https://sites.psu.edu/robox/about-us-2/)), PSU Mechnittany &mdash; Fall 2024 – Summer 2025
 - Led the embedded systems team for RoboMaster, achieving a Top-5 placement at the 2025 competition.
 </div>
 
 <div class="card" markdown="1">
-### Research Intern, iChase Technology Co. &mdash; Spring 2022 – Summer 2022
-Industry-academia collaboration with NCHU focused on biosecurity in poultry houses.
+### Lab–Industry Collaboration with <a href="https://www.ichase.io/" target="_blank" rel="noopener">iChase Technology</a> &mdash; Spring 2022 – Summer 2022
+As a research assistant from the NCHU lab, I helped iChase Technology build a prototype for biosecurity in poultry houses.
 - **AI-Based Bird Tracking and Laser-Driven Repelling System** — Developed a YOLO-based tracking pipeline integrated with a laser deterrent for avian-influenza prevention.
 </div>
 
@@ -65,6 +70,7 @@ Industry-academia collaboration with NCHU focused on biosecurity in poultry hous
 ### Research Assistant, [Precision & Micro-Mechatronics Lab](https://pmmlnchu.wordpress.com/), NCHU &mdash; Spring 2019 – Summer 2022
 - Designed an autonomous greenhouse robot integrating RGB and thermal cameras for plant-health monitoring.
 - Led a 4-member robotics team in the Agricultural Robotics Competition, achieving 2nd (2019) and 3rd (2020).
+- [More about my undergraduate projects &rarr;](undergrad.html)
 </div>
 
 <div class="figure-grid">

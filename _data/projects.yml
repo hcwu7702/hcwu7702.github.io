@@ -1,0 +1,146 @@
+# Projects shown on projects.html.
+#
+# To add a project, add one entry below. Fields:
+#   title    card title
+#   block    which loop block it belongs to: navigation | observation | locomotion |
+#            estimation | environment   (research map),
+#            locomotion+environment  (top-right tile linked to both blocks), or: other  (Other Projects grid)
+#   image    thumbnail path (leave out to show a "media coming soon" placeholder)
+#   fit      cover  -> crop photos to fill the thumbnail; leave out for diagrams (shown whole)
+#   status   review | prep  -> "Under review" / "In preparation" chip (leave out otherwise)
+#   venue    short meta line (venue, role, years), shown as a pill
+#   badge    pill colour for the venue: venue | dissertation | tool | role | team | undergrad
+#   thumb_text  text for the placeholder thumbnail when there is no image yet
+#   url      link target (leave out if there is no page yet)
+#   external true -> open the link in a new tab
+#   video    true -> adds a "Video" pill
+#   partner  collaborator pill (gray), e.g. "× AlphaZ"
+#   summary  one or two sentences, shown on hover
+#
+# Each block's slot holds any number of tiles; they stack under the block label.
+
+- title: StratMamba
+  block: navigation
+  image: assets/projects/stratmamba/IROS_Real_world_Go1.jpg
+  fit: cover
+  venue: IEEE/RSJ IROS 2026
+  badge: venue
+  partner: × AlphaZ
+  video: true
+  url: stratmamba.html
+  summary: A dual-stream Mamba policy that splits reactive obstacle avoidance from strategic, goal-directed LiDAR navigation. Validated on a real Unitree Go1.
+
+- title: World Model–Related Research
+  block: navigation
+  image: assets/img/keyvisual/world_model_preview.jpg
+  url: latent-world-model.html
+  status: prep
+  partner: × AlphaZ
+  summary: Latent world models that imagine the effect of actions for robot navigation, in collaboration with AlphaZ Robotics.
+
+- title: Policy Input Design–Related Research
+  block: observation
+  image: assets/img/keyvisual/policy_input_preview.jpg
+  url: error-feedback.html
+  status: prep
+  summary: How the choice of policy inputs affects learned tracking control, studied in simulation.
+
+- title: Stateful Dual-Stream Locomotion Policy
+  block: locomotion
+  image: assets/img/keyvisual/dual_stream_preview.jpg
+  url: stratmamba-ef-rl.html
+  venue: Dissertation work
+  badge: dissertation
+  summary: A stateful two-stream actor for torque-based quadruped locomotion that receives the tracking error as an input.
+
+- title: Torque-Based AMP Locomotion
+  block: locomotion
+  image: assets/img/keyvisual/amp_preview.jpg
+  url: torque-amp.html
+  venue: Dissertation work
+  badge: dissertation
+  summary: Multi-gait quadruped locomotion learned directly in torque space with adversarial motion priors.
+
+- title: Learned State Estimation
+  block: estimation
+  image: assets/img/keyvisual/estimation_overview_v2.jpg
+  url: learned-state-estimation.html
+  status: review
+  venue: L4DC 2027
+  badge: venue
+  summary: Learned predictor–corrector estimators for legged robots under different data rates, feedback, and noise conditions.
+
+- title: PreCoNet
+  block: estimation
+  image: assets/img/keyvisual/preconet_preview.jpg
+  url: preconet.html
+  status: prep
+  venue: Dissertation work
+  badge: dissertation
+  summary: A predictor–corrector neural state estimator for quadruped locomotion.
+
+- title: Isaac-Sim Stream Manager
+  block: environment
+  image: assets/img/projects/isaacsim/isaac-sim-in-browser.jpg
+  fit: cover
+  venue: Tutorial tool for Course
+  badge: tool
+  url: isaacsim-tools.html#stream-manager
+  summary: Isaac Sim on a lab GPU workstation, streamed to laptop browsers for class demos, one instance per GPU, with admin and student panels.
+
+- title: Isaac-Sim Data Collection
+  block: environment
+  image: assets/img/projects/isaacsim/park-rain.jpg
+  fit: cover
+  venue: Simulation tool for Lab
+  badge: tool
+  url: isaacsim-tools.html#data-collection
+  summary: A system to record LiDAR, IMU and ground truth from legged robots in simulated scenes with rain and snow.
+
+- title: Gait Energy Study
+  block: locomotion+environment
+  image: assets/img/projects/gait-energy/system.jpg
+  venue: Research project
+  badge: tool
+  video: true
+  url: isaacsim-tools.html#gait-energy
+  summary: A low-level torque control pipeline in Isaac Sim, used to study how energy use changes across gaits and slopes on a Go1.
+
+- title: Safety Filtering for Vision–Language–Action Models
+  block: other
+  image: assets/img/projects/safevla/summary.jpg
+  status: review
+  venue: Co-author
+  badge: role
+  video: true
+  url: https://safe-vla-fmcbf.netlify.app/
+  external: true
+  summary: A control-barrier-function step inside the flow-matching action expert keeps robot-arm actions safe, with no extra data or tuning.
+
+- title: Safety-Critical Position Control of Robots
+  block: other
+  image: assets/img/projects/acc/block_diagram.jpg
+  venue: ACC 2025 · Co-author
+  badge: venue
+  video: true
+  url: https://safe-position-control-robot.netlify.app/
+  external: true
+  summary: A CBF-QP safety filter in front of a model-based or model-free controller keeps robot position control safe.
+
+- title: RoboMaster Embedded Systems Team
+  block: other
+  image: assets/img/research/Robomaster_RoboX_Team.jpg
+  fit: cover
+  venue: PSU Mechnittany · Team Captain, 2024–2025
+  badge: team
+  url: https://sites.psu.edu/robox/about-us-2/
+  external: true
+  summary: Led the embedded systems team to a Top-5 finish at the 2025 RoboMaster competition.
+
+- title: Undergraduate Robotics and AI Projects
+  block: other
+  image: assets/img/research/Plant_Water_Stress_Monitoring_System_1.jpg
+  venue: NCHU · 2019–2022
+  badge: undergrad
+  url: undergrad.html
+  summary: An RGB-thermal greenhouse monitoring system, field-robot competitions, and a YOLO bird-tracking prototype with laser deterrence.

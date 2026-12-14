@@ -27,11 +27,11 @@
   <meta name="twitter:description" content="{{ site.description }}">
   <meta name="twitter:image" content="{{ '/assets/img/profile.jpg' | absolute_url }}">
 
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   <header class="site-header">
-    <nav class="container" aria-label="Main navigation">
+    <nav class="container{% if page.wide %} container--wide{% endif %}" aria-label="Main navigation">
       <p class="site-title"><a href="index.html">Hung-Chieh Wu</a></p>
       <ul>
         <li><a href="index.html" {% if page.url == '/' or page.url contains 'index' %}class="active"{% endif %}>Home</a></li>
@@ -43,7 +43,7 @@
     </nav>
   </header>
 
-  <main class="container">
+  <main class="container{% if page.wide %} container--wide{% endif %}">
     {{ content }}
   </main>
 
@@ -55,8 +55,12 @@
     </div>
   </footer>
 
-  <script src="{{ '/assets/js/lightbox.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/carousel.js' | relative_url }}" defer></script>
-  <script src="{{ '/assets/js/external-links.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/lightbox.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/carousel.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/slideshow.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/news-scroll.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/loop-link.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/pp-nav.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/external-links.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

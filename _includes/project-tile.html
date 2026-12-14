@@ -1,0 +1,10 @@
+{%- assign p = include.p -%}
+{%- if p.url -%}<a class="tile{% if include.vertical %} tile--v{% endif %}" href="{{ p.url }}"{% if p.external %} target="_blank" rel="noopener"{% endif %}>
+{%- else -%}<div class="tile tile--static{% if include.vertical %} tile--v{% endif %}" tabindex="0">{%- endif %}
+  {% if p.image %}<img class="tile-thumb{% if p.fit == 'cover' %} tile-thumb--cover{% endif %}" src="{{ p.image | relative_url }}" alt="{{ p.title }}">{% else %}<span class="tile-thumb tile-thumb--empty">{{ p.thumb_text | default: p.title }}<br><small>media coming soon</small></span>{% endif %}
+  <span class="tile-text">
+    <span class="tile-title">{{ p.title }}</span>
+    <span class="tile-meta">{% if p.status == 'review' %}<span class="status status--review">Under review</span>{% elsif p.status == 'prep' %}<span class="status status--prep">In preparation</span>{% endif %}{% if p.video %}<span class="tag-chip tag-chip--video">&#9654; Video</span>{% endif %}{% if p.venue %}<span class="tag-chip tag-chip--{{ p.badge | default: 'venue' }}">{{ p.venue }}</span>{% endif %}{% if p.partner %}<span class="tag-chip tag-chip--role">{{ p.partner }}</span>{% endif %}</span>
+    <span class="tile-sum">{{ p.summary }}</span>
+  </span>
+{% if p.url %}</a>{% else %}</div>{% endif %}

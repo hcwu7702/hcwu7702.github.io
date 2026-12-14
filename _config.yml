@@ -25,6 +25,7 @@ exclude:
   - Gemfile.lock
   - node_modules/
   - vendor/
+  - README.md
 
 # Optional: Enable Markdown options
 markdown: kramdown
